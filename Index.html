@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curtain Fabric Calculator</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Inter font and necessary colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'gray-900': '#111827',
+                        'gray-800': '#1f2937',
+                        'gray-700': '#374151',
+                        'gray-600': '#4b5563',
+                        'indigo-600': '#4f46e5',
+                        'indigo-900': '#3730a3',
+                    }
+                }
+            }
+        }
+    </script>
+  </head>
+  <body class="bg-gray-900">
+    <!-- The root element where the React application will render -->
+    <div id="root"></div>
+    <!-- Script to load and run the React application -->
+    <script type="module" src="/src/App.jsx"></script>
+  </body>
+</html>
